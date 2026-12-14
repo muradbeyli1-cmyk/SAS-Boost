@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import Link from "next/link";
 import { BENEFITS, CONDITIONS, FAQS, OUTCOMES, PHASES, SITE, STEPS, TRACKS } from "@/lib/program";
 import { getPublicStats } from "@/lib/data";
@@ -56,8 +56,7 @@ export default async function HomePage() {
           <div className="relative">
             <div className="overflow-hidden rounded-3xl border border-white/20 shadow-2xl">
               <Image
-             src="https://unsplash.com"
-
+                src="https://unsplash.com"
                 alt="Qulaqlıqla dinləmə seansında olan uşaq"
                 width={900}
                 height={1100}
@@ -187,8 +186,7 @@ export default async function HomePage() {
         <Container className="grid items-center gap-10 lg:grid-cols-2">
           <div className="overflow-hidden rounded-3xl card-shadow">
             <Image
-              https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=900
-
+              src="https://unsplash.com"
               alt="Dinləmə seansı avadanlığı"
               width={900}
               height={700}
@@ -378,8 +376,7 @@ export default async function HomePage() {
         <Container className="grid items-center gap-10 lg:grid-cols-2">
           <div className="overflow-hidden rounded-3xl card-shadow">
             <Image
-             https://images.unsplash.com/photo-1511895426328-dc8714191300?w=900
-
+              src="https://unsplash.com"
               alt="Valideyn və uşaq məşq edir"
               width={900}
               height={700}
@@ -417,3 +414,6 @@ export default async function HomePage() {
     </>
   );
 }
+
+
+
