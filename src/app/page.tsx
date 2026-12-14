@@ -56,7 +56,7 @@ export default async function HomePage() {
           <div className="relative">
             <div className="overflow-hidden rounded-3xl border border-white/20 shadow-2xl">
               <Image
-                src="/images/hero.jpg"
+                                src="https://unsplash.com"
                 alt="Qulaqlıqla dinləmə seansında olan uşaq"
                 width={900}
                 height={1100}
