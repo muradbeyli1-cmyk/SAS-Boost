@@ -187,7 +187,8 @@ export default async function HomePage() {
         <Container className="grid items-center gap-10 lg:grid-cols-2">
           <div className="overflow-hidden rounded-3xl card-shadow">
             <Image
-              src="/images/session.jpg"
+              https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=900
+
               alt="Dinləmə seansı avadanlığı"
               width={900}
               height={700}
@@ -377,7 +378,8 @@ export default async function HomePage() {
         <Container className="grid items-center gap-10 lg:grid-cols-2">
           <div className="overflow-hidden rounded-3xl card-shadow">
             <Image
-              src="/images/family.jpg"
+             https://images.unsplash.com/photo-1511895426328-dc8714191300?w=900
+
               alt="Valideyn və uşaq məşq edir"
               width={900}
               height={700}
