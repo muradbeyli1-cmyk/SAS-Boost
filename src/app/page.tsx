@@ -56,7 +56,7 @@ export default async function HomePage() {
           <div className="relative">
             <div className="overflow-hidden rounded-3xl border border-white/20 shadow-2xl">
               <Image
-                src="https://unsplash.com"
+                src="https://https://unsplash.com"
                 alt="Qulaqlıqla dinləmə seansında olan uşaq"
                 width={900}
                 height={1100}
@@ -186,7 +186,7 @@ export default async function HomePage() {
         <Container className="grid items-center gap-10 lg:grid-cols-2">
           <div className="overflow-hidden rounded-3xl card-shadow">
             <Image
-              src="https://unsplash.com"
+              src="https://https://unsplash.com"
               alt="Dinləmə seansı avadanlığı"
               width={900}
               height={700}
@@ -376,7 +376,7 @@ export default async function HomePage() {
         <Container className="grid items-center gap-10 lg:grid-cols-2">
           <div className="overflow-hidden rounded-3xl card-shadow">
             <Image
-              src="https://unsplash.com"
+              src="https://https://unsplash.com"
               alt="Valideyn və uşaq məşq edir"
               width={900}
               height={700}
@@ -414,6 +414,7 @@ export default async function HomePage() {
     </>
   );
 }
+
 
 
 
